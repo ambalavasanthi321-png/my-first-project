@@ -1,0 +1,16 @@
+chown username file Changes the owner of a file or directory.
+chown -R username folder Recursively changes the owner of a directory and its contents.
+chown username folder/* Changes the owner of matching non-hidden entries directly inside folder.
+chgrp groupname file Changes the group owner of a file or directory.
+chgrp -R groupname folder Recursively changes the group of a directory and its contents.
+chgrp groupname folder/* Changes the group of matching non-hidden entries directly inside folder.
+chown username:groupname file Changes both the user owner and group owner.
+chown -R username:groupname
+folder
+Recursively changes user and group ownership.
+chown username:groupname folder/* Changes user and group ownership of matching entries directly inside folder.
+chmod 777 file Gives read, write, and execute permissions to user, group, and others.
+chmod -R 777 folder Recursively grants full permissions to everyone; avoid as a production fix.
+chmod 567 folder/* Sets user=r-x, group=rw-, and others=rwx on matching entries directly inside
+folder.
+
